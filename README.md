@@ -1,5 +1,9 @@
 # Hwang's Skills
 
+**한국어** · [English](README.en.md)
+
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 작업을 시작하거나 다시 이어갈 때 사용하는 개인 Codex 스킬 모음입니다.
 
 ## 스킬 목록
@@ -23,3 +27,9 @@ $guide 동네 가게 사진으로 작은 사진집을 만들고 싶어. 어떤 �
 ```
 
 [사용 예시](skills/guide/README.md#사용-예시) · [변경 기록](CHANGELOG.md)
+
+## 라이선스
+
+Copyright © 2027 devbyhwang · [MIT License](LICENSE)
+
+상업적 이용, 수정, 재배포가 가능합니다. 원본의 전부 또는 상당 부분을 복사하거나 배포할 때는 저작권 표시와 MIT 허가문을 함께 포함해 주세요.

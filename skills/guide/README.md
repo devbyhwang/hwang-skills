@@ -1,5 +1,9 @@
 # guide
 
+**한국어** · [English](README.en.md)
+
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](../../LICENSE)
+
 현재 작업에서 다음에 할 일 하나를 고르고, AI에게 바로 보낼 수 있는 요청문을 제안합니다. 호출 중에는 작업물을 수정하거나 제안한 작업을 실행하지 않습니다.
 
 ## 설치
@@ -61,3 +65,9 @@ Codex에서 새 대화를 열어 `$guide`를 입력합니다. 목록에 보이�
 - 할 일이 끝났거나 외부 답변만 기다리면 될 때는 추가 요청문을 생략합니다.
 
 [스킬 지침](SKILL.md) · [표시 설정](agents/openai.yaml) · [전체 스킬](../../README.md)
+
+## 라이선스
+
+Copyright © 2027 devbyhwang · [MIT License](../../LICENSE)
+
+상업적 이용, 수정, 재배포가 가능합니다. 원본의 전부 또는 상당 부분을 복사하거나 배포할 때는 저작권 표시와 MIT 허가문을 함께 포함해 주세요.

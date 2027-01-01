@@ -1,0 +1,4 @@
+interface:
+  display_name: "Guide · Multilingual"
+  short_description: "Get a checklist and next prompt in your language"
+  default_prompt: "$guide-multilingual"

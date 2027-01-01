@@ -1,0 +1,4 @@
+interface:
+  display_name: "작업 방향 안내"
+  short_description: "현재 작업을 짚고 다음 순서와 AI에게 바로 보낼 질문이나 지시문을 추천합니다"
+  default_prompt: "$guide 현재 진행 상황, 앞으로의 진행 순서, 지금 추천하는 작업 순으로 알려줘. 진행 순서는 체크리스트로 보여주고 AI에게 맡길 일이 있으면 요청문도 넣어줘."
